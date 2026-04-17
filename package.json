@@ -1,0 +1,17 @@
+{
+  "name": "dynamic_form",
+  "version": "1.0.0",
+  "description": "A modern, feature-rich contact management application built with **100% Vanilla JavaScript** (no frameworks or libraries).",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "mongoose": "^9.4.1"
+  }
+}
